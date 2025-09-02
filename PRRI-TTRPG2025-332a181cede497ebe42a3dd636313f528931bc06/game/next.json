@@ -1,0 +1,10 @@
+{
+    "scene": "brod",
+    "show": [
+        "beba_morki_pas",
+        "kralj_dante",
+        "bugman"
+    ],
+    "sound": "pluck",
+    "bgm": "_silence"
+}
