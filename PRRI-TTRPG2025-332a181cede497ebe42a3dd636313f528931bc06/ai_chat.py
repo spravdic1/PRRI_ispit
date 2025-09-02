@@ -7,7 +7,7 @@ Real LLM integration for generating game content including:
 - Automated dialogues
 - Random quests and events
 """
-
+import os
 import tkinter as tk
 from tkinter import ttk, scrolledtext, messagebox
 import json
@@ -15,7 +15,9 @@ import requests
 import threading
 from datetime import datetime
 import random
+from dotenv import load_dotenv
 
+load_dotenv()
 class AIChatWindow:
     def __init__(self, parent):
         self.parent = parent
@@ -24,9 +26,9 @@ class AIChatWindow:
         self.window.geometry("900x700")
         self.window.resizable(True, True)
         
-        self.api_key = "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"
+        self.api_key = os.getenv("api_key")
         
-        self.api_url = "https://api.openai.com/v1/responses"
+        self.api_url = os.getenv("api_url")
         
         self.chat_history = []
         
